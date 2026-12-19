@@ -9,5 +9,5 @@
   "cuesparkVersion": ">=0.1.0",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-tts/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-tts/releases/download/v0.2.0-alpha.11/plugin-tts.zip",
-  "sha256": "3aa69c8fca3bca001b81aadcb0464c7e1ab617e5d420efc397fd3357b7bf3838"
+  "sha256": "7b4cb8df5013b56fc9c44ae8f2223dec3d1e1dc6f7dec3f6cf541a6f3640033e"
 }
