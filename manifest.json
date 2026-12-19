@@ -6,8 +6,8 @@
   "icon": "ri:speak-line",
   "entry": "dist/index.js",
   "dependencies": [],
-  "cuesparkVersion": ">=0.1.0",
+  "cuesparkVersion": ">=0.1.0-alpha.25",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-tts/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-tts/releases/download/v0.2.0-alpha.11/plugin-tts.zip",
-  "sha256": "7b4cb8df5013b56fc9c44ae8f2223dec3d1e1dc6f7dec3f6cf541a6f3640033e"
+  "sha256": "ea0c3971d523fd2dab86d9124f08eb67f6341ce5d2250d62c590114ce34e8349"
 }
